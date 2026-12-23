@@ -1,0 +1,16 @@
+/build*/
+/install*/
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+*.pdb
+*.ilk
+*.gif
+*.png
+*.rgba
+*.log
